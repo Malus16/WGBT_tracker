@@ -3,3 +3,6 @@ venv/
 __pycache__/
 .streamlit/
 *.pyc
+open_meteo_cache.sqlite
+wbgt.py.old
+streamlit.log
