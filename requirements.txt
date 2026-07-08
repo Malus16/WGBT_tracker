@@ -1,6 +1,11 @@
 streamlit
 pandas
+numpy
 geopy
 meteostat
 thermofeel
 requests
+requests-cache
+global-land-mask
+reverse_geocoder
+plotly
