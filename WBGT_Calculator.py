@@ -184,8 +184,11 @@ with tab3:
                         directs = hourly_data.get("direct_radiation", [])
                         dnis = hourly_data.get("direct_normal_irradiance", [])
 
+                        utc_offset_secs = data.get("utc_offset_seconds", 0)
+                        
                         df_beta = pd.DataFrame({
-                            "Time": pd.to_datetime(times),
+                            "Time (Local)": pd.to_datetime(times),
+                            "Time (UTC)": pd.to_datetime(times) - timedelta(seconds=utc_offset_secs),
                             "Temperature (°C)": temps,
                             "Relative Humidity (%)": rhums,
                             "Pressure (hPa)": pressures,
@@ -238,11 +241,13 @@ with tab3:
                             """
                             st.markdown(legend_html, unsafe_allow_html=True)
 
-                            display_df = df_beta[["Time", "Temperature (°C)", "Relative Humidity (%)", "Shortwave Rad (W/m²)", "WBGT Simple (°C)", "WBGT Liljegren (°C)", "UTCI (°C)"]].copy()
+                            display_df = df_beta[["Time (Local)", "Time (UTC)", "Temperature (°C)", "Relative Humidity (%)", "Shortwave Rad (W/m²)", "WBGT Simple (°C)", "WBGT Liljegren (°C)", "UTCI (°C)"]].copy()
 
-                            now_utc = datetime.utcnow()
+                            now_local = datetime.utcnow() + timedelta(seconds=utc_offset_secs)
+                            
                             styled_beta = display_df.style.format({
-                                "Time": lambda t: t.strftime('%b %d, %H:%M') + ('*' if t > now_utc else ''),
+                                "Time (Local)": lambda t: t.strftime('%b %d, %H:%M') + ('*' if t > now_local else ''),
+                                "Time (UTC)": lambda t: t.strftime('%b %d, %H:%M'),
                                 "Temperature (°C)": "{:.1f}",
                                 "Relative Humidity (%)": "{:.0f}",
                                 "Shortwave Rad (W/m²)": "{:.0f}",
@@ -253,7 +258,7 @@ with tab3:
 
                             st.dataframe(styled_beta, use_container_width=True, hide_index=True, height=600)
 
-                            plot_df = df_beta.set_index("Time")[["WBGT Simple (°C)", "WBGT Liljegren (°C)", "UTCI (°C)"]].round(1)
+                            plot_df = df_beta.set_index("Time (Local)")[["WBGT Simple (°C)", "WBGT Liljegren (°C)", "UTCI (°C)"]].round(1)
                             plot_df.index = plot_df.index.strftime('%b %d, %H:%M')
                             st.line_chart(plot_df)
 
