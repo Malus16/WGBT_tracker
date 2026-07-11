@@ -8,6 +8,7 @@ from meteostat import Point, daily, hourly, stations
 import requests
 from utils.api import get_location_coordinates, get_world_cup_matches, process_world_cup_data, process_upcoming_world_cup_data
 from utils.physics import calculate_wbgt_celsius, calculate_advanced_indices, color_wbgt, color_utci
+import pvlib
 
 st.title("WBGT Calculator")
 
@@ -268,28 +269,136 @@ with tab3:
                     st.error(f"An error occurred: {e}")
 
 with tab4:
-    st.write("Manually calculate the Simple WBGT by entering a specific Temperature and Relative Humidity.")
+    st.write("Manually calculate WBGT by entering specific weather parameters.")
     
-    col_t, col_rh = st.columns(2)
-    with col_t:
-        manual_temp = st.number_input("Temperature (°C)", value=30.0, step=0.1, format="%.1f")
-    with col_rh:
-        manual_rh = st.number_input("Relative Humidity (%)", value=50, min_value=0, max_value=100, step=1, format="%d")
-        
-    if st.button("Calculate Manual WBGT"):
-        manual_wbgt = calculate_wbgt_celsius(manual_temp, manual_rh)
-        # Handle case where numpy array is returned (if thermofeel wraps the float)
-        if hasattr(manual_wbgt, 'item'):
-            manual_wbgt = manual_wbgt.item()
+    manual_mode = st.radio("Calculator Mode", ["Simple Mode", "Advanced Mode (Liljegren & UTCI)"], horizontal=True)
+    
+    st.divider()
+    
+    if manual_mode == "Simple Mode":
+        st.info("Uses the simplified empirical estimation based only on temperature and humidity.")
+        col_t, col_rh = st.columns(2)
+        with col_t:
+            manual_temp = st.number_input("Temperature (°C)", value=30.0, step=0.1, format="%.1f", key="simple_temp")
+        with col_rh:
+            manual_rh = st.number_input("Relative Humidity (%)", value=50, min_value=0, max_value=100, step=1, format="%d", key="simple_rh")
             
-        st.subheader("Result")
-        if manual_wbgt > 32:
-            st.error(f"### Extreme\n**WBGT: {manual_wbgt:.1f} °C**")
-        elif manual_wbgt > 29.5:
-            st.error(f"### Very Strong\n**WBGT: {manual_wbgt:.1f} °C**")
-        elif manual_wbgt > 27.8:
-            st.warning(f"### Strong\n**WBGT: {manual_wbgt:.1f} °C**")
-        elif manual_wbgt > 25.6:
-            st.warning(f"### Moderate\n**WBGT: {manual_wbgt:.1f} °C**")
-        else:
-            st.success(f"### Safe\n**WBGT: {manual_wbgt:.1f} °C**")
+        if st.button("Calculate Simple WBGT"):
+            manual_wbgt = calculate_wbgt_celsius(manual_temp, manual_rh)
+            if hasattr(manual_wbgt, 'item'):
+                manual_wbgt = manual_wbgt.item()
+                
+            st.subheader("Result")
+            if manual_wbgt > 32:
+                st.error(f"### Extreme\n**WBGT: {manual_wbgt:.1f} °C**")
+            elif manual_wbgt > 29.5:
+                st.error(f"### Very Strong\n**WBGT: {manual_wbgt:.1f} °C**")
+            elif manual_wbgt > 27.8:
+                st.warning(f"### Strong\n**WBGT: {manual_wbgt:.1f} °C**")
+            elif manual_wbgt > 25.6:
+                st.warning(f"### Moderate\n**WBGT: {manual_wbgt:.1f} °C**")
+            else:
+                st.success(f"### Safe\n**WBGT: {manual_wbgt:.1f} °C**")
+
+    else:
+        st.info("Uses `pvlib` to estimate theoretical solar radiation based on your location, time, and cloud cover, then calculates the physically-based Liljegren WBGT and UTCI.")
+        
+        c1, c2, c3 = st.columns(3)
+        with c1:
+            adv_loc = st.text_input("Location", value="Miami, FL", key="adv_loc")
+        with c2:
+            adv_date = st.date_input("Date", datetime.today().date(), key="adv_date")
+        with c3:
+            adv_time = st.time_input("Time (Local)", time(12, 0), key="adv_time")
+            
+        st.write("---")
+        
+        c4, c5, c6 = st.columns(3)
+        with c4:
+            adv_temp = st.number_input("Temperature (°C)", value=30.0, step=0.5, format="%.1f", key="adv_temp")
+            adv_wind = st.number_input("Wind Speed (m/s)", value=2.0, step=0.5, min_value=0.0, format="%.1f", key="adv_wind")
+        with c5:
+            adv_rh = st.number_input("Relative Humidity (%)", value=50, min_value=0, max_value=100, step=1, format="%d", key="adv_rh")
+            adv_pres = st.number_input("Pressure (hPa)", value=1013, step=1, key="adv_pres")
+        with c6:
+            adv_clouds = st.slider("Cloud Cover (%)", 0, 100, 0, key="adv_clouds")
+            
+        if st.button("Calculate Advanced WBGT"):
+            with st.spinner("Estimating solar radiation and calculating indices..."):
+                lat, lon = get_location_coordinates(adv_loc)
+                if lat is None or lon is None:
+                    st.error("Could not find coordinates for that location.")
+                else:
+                    # Construct timezone-aware datetime assuming local time (using crude approximation or localized if possible, but pvlib can take local tz if known. We'll use UTC for simplicity if we can't infer tz, but since we want solar position, tz matters. Let's assume the user enters local time, we can just use the longitude to approximate timezone offset, or simply feed it to pvlib as UTC if we assume they enter UTC, but they probably enter local time).
+                    # A robust way is to just use standard longitude offset (15 degrees per hour)
+                    offset_hours = round(lon / 15.0)
+                    local_dt = datetime.combine(adv_date, adv_time)
+                    utc_dt = local_dt - timedelta(hours=offset_hours)
+                    
+                    # Create pvlib location
+                    loc = pvlib.location.Location(lat, lon)
+                    
+                    # Get clear sky irradiance (needs tz-aware DatetimeIndex)
+                    times = pd.date_range(utc_dt, periods=1, freq='h', tz='UTC')
+                    cs = loc.get_clearsky(times)
+                    
+                    ghi_clear = cs['ghi'].iloc[0]
+                    dni_clear = cs['dni'].iloc[0]
+                    dhi_clear = cs['dhi'].iloc[0]
+                    
+                    # Extremely simple cloud attenuation: 1 - 0.75 * (cloud_fraction^3.4) (Kasten & Czeplak, 1980)
+                    cloud_frac = adv_clouds / 100.0
+                    attenuation = 1.0 - 0.75 * (cloud_frac ** 3.4)
+                    
+                    ghi = ghi_clear * attenuation
+                    dni = dni_clear * attenuation
+                    
+                    # direct_radiation (horizontal) = ghi - dhi_attenuated (approx)
+                    # or more accurately, direct_rad = dni * cos(sza)
+                    solar_pos = loc.get_solarposition(times)
+                    zenith = solar_pos['zenith'].iloc[0]
+                    import numpy as np
+                    dir_rad = max(0, dni * np.cos(np.radians(zenith)))
+                    
+                    st.success(f"**Estimated Solar Radiation**: GHI = {ghi:.1f} W/m², DNI = {dni:.1f} W/m²")
+                    
+                    wbgt_vals, utci_vals = calculate_advanced_indices(
+                        temp_c=[adv_temp],
+                        rh=[adv_rh],
+                        pres_hpa=[adv_pres],
+                        wind_ms=[adv_wind],
+                        sw_rad=[ghi],
+                        dir_rad=[dir_rad],
+                        dni=[dni]
+                    )
+                    
+                    res_wbgt = wbgt_vals[0]
+                    res_utci = utci_vals[0]
+                    
+                    col_res1, col_res2 = st.columns(2)
+                    
+                    with col_res1:
+                        st.subheader("Liljegren WBGT")
+                        if res_wbgt > 32:
+                            st.error(f"### Extreme\n**WBGT: {res_wbgt:.1f} °C**")
+                        elif res_wbgt > 29.5:
+                            st.error(f"### Very Strong\n**WBGT: {res_wbgt:.1f} °C**")
+                        elif res_wbgt > 27.8:
+                            st.warning(f"### Strong\n**WBGT: {res_wbgt:.1f} °C**")
+                        elif res_wbgt > 25.6:
+                            st.warning(f"### Moderate\n**WBGT: {res_wbgt:.1f} °C**")
+                        else:
+                            st.success(f"### Safe\n**WBGT: {res_wbgt:.1f} °C**")
+                            
+                    with col_res2:
+                        st.subheader("UTCI")
+                        if res_utci > 46:
+                            st.error(f"### Extreme Heat Stress\n**UTCI: {res_utci:.1f} °C**")
+                        elif res_utci > 38:
+                            st.error(f"### Very Strong Heat Stress\n**UTCI: {res_utci:.1f} °C**")
+                        elif res_utci > 32:
+                            st.warning(f"### Strong Heat Stress\n**UTCI: {res_utci:.1f} °C**")
+                        elif res_utci > 26:
+                            st.warning(f"### Moderate Heat Stress\n**UTCI: {res_utci:.1f} °C**")
+                        else:
+                            st.success(f"### No Thermal Stress\n**UTCI: {res_utci:.1f} °C**")
