@@ -11,7 +11,7 @@ from utils.physics import calculate_wbgt_celsius, calculate_advanced_indices, co
 
 st.title("WBGT Calculator")
 
-tab1, tab2, tab3 = st.tabs(["Custom Location", "FIFA World Cup 2026", "Beta Advanced Calculator"])
+tab1, tab2, tab3, tab4 = st.tabs(["Custom Location", "FIFA World Cup 2026", "Beta Advanced Calculator", "Manual Calculator"])
 
 with tab1:
     st.info("**Disclaimer:** This tool uses the Australian Bureau of Meteorology's simplified empirical estimation for WBGT based only on 2m temperature and relative humidity. It is an empirical screening estimate (no radiation/wind term), intended for moderate-to-warm outdoor conditions; it is not a substitute for a physically-based calculation where definitive accuracy matters.")
@@ -198,7 +198,6 @@ with tab3:
                             "DNI (W/m²)": dnis
                         })
 
-                        df_beta["Wind Speed (m/s)"] = df_beta["Wind Speed (m/s)"] * (1000 / 3600)
                         df_beta = df_beta.dropna()
 
                         if df_beta.empty:
@@ -267,3 +266,30 @@ with tab3:
                         st.error(f"Failed to fetch data from Open-Meteo. Status code: {response.status_code}")
                 except Exception as e:
                     st.error(f"An error occurred: {e}")
+
+with tab4:
+    st.write("Manually calculate the Simple WBGT by entering a specific Temperature and Relative Humidity.")
+    
+    col_t, col_rh = st.columns(2)
+    with col_t:
+        manual_temp = st.number_input("Temperature (°C)", value=30.0, step=0.1, format="%.1f")
+    with col_rh:
+        manual_rh = st.number_input("Relative Humidity (%)", value=50, min_value=0, max_value=100, step=1, format="%d")
+        
+    if st.button("Calculate Manual WBGT"):
+        manual_wbgt = calculate_wbgt_celsius(manual_temp, manual_rh)
+        # Handle case where numpy array is returned (if thermofeel wraps the float)
+        if hasattr(manual_wbgt, 'item'):
+            manual_wbgt = manual_wbgt.item()
+            
+        st.subheader("Result")
+        if manual_wbgt > 32:
+            st.error(f"### Extreme\n**WBGT: {manual_wbgt:.1f} °C**")
+        elif manual_wbgt > 29.5:
+            st.error(f"### Very Strong\n**WBGT: {manual_wbgt:.1f} °C**")
+        elif manual_wbgt > 27.8:
+            st.warning(f"### Strong\n**WBGT: {manual_wbgt:.1f} °C**")
+        elif manual_wbgt > 25.6:
+            st.warning(f"### Moderate\n**WBGT: {manual_wbgt:.1f} °C**")
+        else:
+            st.success(f"### Safe\n**WBGT: {manual_wbgt:.1f} °C**")
