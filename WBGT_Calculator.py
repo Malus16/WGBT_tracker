@@ -274,7 +274,15 @@ with tab3:
         c4, c5, c6 = st.columns(3)
         with c4:
             adv_temp = st.number_input("Temperature (°C)", value=30.0, step=0.5, format="%.1f", key="adv_temp")
-            adv_wind = st.number_input("Wind Speed (m/s)", value=2.0, step=0.5, min_value=0.0, format="%.1f", key="adv_wind")
+            adv_wind = st.number_input(
+                "Wind Speed at 10m (m/s)",
+                value=2.0,
+                step=0.5,
+                min_value=0.0,
+                format="%.1f",
+                help="Standard meteorological wind speed at 10 m height (automatically scaled for WBGT).",
+                key="adv_wind",
+            )
         with c5:
             adv_rh = st.number_input("Relative Humidity (%)", value=50, min_value=0, max_value=100, step=1, format="%d", key="adv_rh")
             adv_pres = st.number_input("Pressure (hPa)", value=1013, step=1, key="adv_pres")
@@ -323,6 +331,7 @@ with tab3:
                         
                         st.success(f"**Estimated Solar Radiation**: GHI = {ghi:.1f} W/m², DNI = {dni:.1f} W/m²")
                         
+                        cossza_val = max(0.0, float(np.cos(np.radians(zenith))))
                         wbgt_vals, utci_vals = calculate_advanced_indices(
                             temp_c=[adv_temp],
                             rh=[adv_rh],
@@ -330,7 +339,8 @@ with tab3:
                             wind_ms=[adv_wind],
                             sw_rad=[ghi],
                             dir_rad=[dir_rad],
-                            dni=[dni]
+                            dni=[dni],
+                            cossza=[cossza_val],
                         )
                         
                         res_wbgt = wbgt_vals[0]
