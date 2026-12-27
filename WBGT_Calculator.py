@@ -15,10 +15,11 @@ st.title("WBGT Calculator")
 tab1, tab2, tab3, tab4 = st.tabs(["Custom Location", "FIFA World Cup 2026", "Beta Advanced Calculator", "Manual Calculator"])
 
 with tab1:
-    st.info("**Disclaimer:** This tool uses the Australian Bureau of Meteorology's simplified empirical estimation for WBGT based only on 2m temperature and relative humidity. It is an empirical screening estimate (no radiation/wind term), intended for moderate-to-warm outdoor conditions; it is not a substitute for a physically-based calculation where definitive accuracy matters.")
+    with st.expander("ℹ️ Disclaimer"):
+        st.info("**Disclaimer:** This tool uses the Australian Bureau of Meteorology's simplified empirical estimation for WBGT based only on 2m temperature and relative humidity. It is an empirical screening estimate (no radiation/wind term), intended for moderate-to-warm outdoor conditions; it is not a substitute for a physically-based calculation where definitive accuracy matters.")
     st.write("Calculate the Wet Bulb Globe Temperature (WBGT) using weather data from Meteostat.")
 
-    location_input = st.text_input("Enter Location (e.g., London, UK):", "London, UK")
+    location_input = st.text_input("Enter Location (e.g., London, UK):", "Copenhagen, Denmark")
 
     col1, col2 = st.columns(2)
     with col1:
@@ -54,8 +55,8 @@ with tab1:
                         data = hourly(station_id, start_dt, end_dt)
 
                     df = data.fetch()
-
-                    if df.empty:
+                    
+                    if df is None or df.empty:
                         st.warning("No weather data available for the selected dates.")
                     else:
                         temp_col = 'tavg' if frequency == "Daily" else 'temp'
@@ -85,7 +86,8 @@ with tab1:
                                 st.caption(f"Source: {attribution}")
 
 with tab2:
-    st.info("**Disclaimer:** This tool uses the Australian Bureau of Meteorology's simplified empirical estimation for WBGT based only on 2m temperature and relative humidity. It is an empirical screening estimate (no radiation/wind term), intended for moderate-to-warm outdoor conditions; it is not a substitute for a physically-based calculation where definitive accuracy matters.")
+    with st.expander("ℹ️ Disclaimer"):
+        st.info("**Disclaimer:** This tool uses the Australian Bureau of Meteorology's simplified empirical estimation for WBGT based only on 2m temperature and relative humidity. It is an empirical screening estimate (no radiation/wind term), intended for moderate-to-warm outdoor conditions; it is not a substitute for a physically-based calculation where definitive accuracy matters.")
     st.write("Analyze the Wet Bulb Globe Temperature (WBGT) for the 2026 FIFA World Cup matches.")
 
     if st.button("Fetch Newest Data"):
@@ -141,8 +143,9 @@ with tab2:
                 st.caption("Source: Weather forecast data by [Open-Meteo.com](https://open-meteo.com/) (CC-BY 4.0). Match schedule from openfootball.")
 
 with tab3:
-    st.write("Test the physically-based Liljegren WBGT calculation using Open-Meteo solar radiation and wind data. Compare it directly with the Simple BOM approximation.")
-    st.info("**Note on Data Source:** This calculator uses Open-Meteo's gridded weather models (Analysis and Forecasts). Because it requires advanced variables like Solar Radiation—which many physical weather stations lack—it simulates the average climate over a grid cell (e.g., 2km x 2km). As a result, the data guarantees 100% availability for the physical WBGT/UTCI calculations, but may differ slightly from exact point-observations at local weather stations.")
+    with st.expander("ℹ️ Note on Data Source"):
+        st.info("**Note on Data Source:** This calculator uses Open-Meteo's gridded weather models (Analysis and Forecasts). Because it requires advanced variables like Solar Radiation—which many physical weather stations lack—it simulates the average climate over a grid cell (e.g., 2km x 2km). As a result, the data guarantees 100% availability for the physical WBGT/UTCI calculations, but may differ slightly from exact point-observations at local weather stations.")
+    st.write("Calculate physically-based Liljegren WBGT and UTCI using Open-Meteo data.")
 
     beta_loc_input = st.text_input("Enter Location:", "London, UK", key="beta_loc")
 
