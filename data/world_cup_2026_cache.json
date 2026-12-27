@@ -1,0 +1,951 @@
+{
+  "fetched_at": "2026-12-27 08:34 UTC",
+  "matches": [
+    {
+      "Kickoff (UTC)": "2026-06-11 19:00",
+      "Match": "Mexico vs South Africa",
+      "Stadium/City": "Mexico City",
+      "Temperature (\u00b0C)": 22.4,
+      "Relative Humidity (%)": 53.0,
+      "WBGT (\u00b0C)": 22.27
+    },
+    {
+      "Kickoff (UTC)": "2026-06-12 02:00",
+      "Match": "South Korea vs Czech Republic",
+      "Stadium/City": "Guadalajara (Zapopan)",
+      "Temperature (\u00b0C)": 21.3,
+      "Relative Humidity (%)": 80.0,
+      "WBGT (\u00b0C)": 23.96
+    },
+    {
+      "Kickoff (UTC)": "2026-06-18 16:00",
+      "Match": "Czech Republic vs South Africa",
+      "Stadium/City": "Atlanta",
+      "Temperature (\u00b0C)": 28.3,
+      "Relative Humidity (%)": 70.0,
+      "WBGT (\u00b0C)": 30.53
+    },
+    {
+      "Kickoff (UTC)": "2026-06-19 01:00",
+      "Match": "Mexico vs South Korea",
+      "Stadium/City": "Guadalajara (Zapopan)",
+      "Temperature (\u00b0C)": 20.8,
+      "Relative Humidity (%)": 81.0,
+      "WBGT (\u00b0C)": 23.53
+    },
+    {
+      "Kickoff (UTC)": "2026-06-25 01:00",
+      "Match": "Czech Republic vs Mexico",
+      "Stadium/City": "Mexico City",
+      "Temperature (\u00b0C)": 16.4,
+      "Relative Humidity (%)": 90.0,
+      "WBGT (\u00b0C)": 19.82
+    },
+    {
+      "Kickoff (UTC)": "2026-06-25 01:00",
+      "Match": "South Africa vs South Korea",
+      "Stadium/City": "Monterrey (Guadalupe)",
+      "Temperature (\u00b0C)": 33.0,
+      "Relative Humidity (%)": 46.0,
+      "WBGT (\u00b0C)": 31.71
+    },
+    {
+      "Kickoff (UTC)": "2026-06-12 19:00",
+      "Match": "Canada vs Bosnia & Herzegovina",
+      "Stadium/City": "Toronto",
+      "Temperature (\u00b0C)": 25.0,
+      "Relative Humidity (%)": 50.0,
+      "WBGT (\u00b0C)": 24.32
+    },
+    {
+      "Kickoff (UTC)": "2026-06-13 19:00",
+      "Match": "Qatar vs Switzerland",
+      "Stadium/City": "San Francisco Bay Area (Santa Clara)",
+      "Temperature (\u00b0C)": 25.6,
+      "Relative Humidity (%)": 48.0,
+      "WBGT (\u00b0C)": 24.63
+    },
+    {
+      "Kickoff (UTC)": "2026-06-18 19:00",
+      "Match": "Switzerland vs Bosnia & Herzegovina",
+      "Stadium/City": "Los Angeles (Inglewood)",
+      "Temperature (\u00b0C)": 20.0,
+      "Relative Humidity (%)": 68.0,
+      "WBGT (\u00b0C)": 21.51
+    },
+    {
+      "Kickoff (UTC)": "2026-06-18 22:00",
+      "Match": "Canada vs Qatar",
+      "Stadium/City": "Vancouver",
+      "Temperature (\u00b0C)": 19.8,
+      "Relative Humidity (%)": 62.0,
+      "WBGT (\u00b0C)": 20.78
+    },
+    {
+      "Kickoff (UTC)": "2026-06-24 19:00",
+      "Match": "Switzerland vs Canada",
+      "Stadium/City": "Vancouver",
+      "Temperature (\u00b0C)": 23.7,
+      "Relative Humidity (%)": 55.0,
+      "WBGT (\u00b0C)": 23.69
+    },
+    {
+      "Kickoff (UTC)": "2026-06-24 19:00",
+      "Match": "Bosnia & Herzegovina vs Qatar",
+      "Stadium/City": "Seattle",
+      "Temperature (\u00b0C)": 26.7,
+      "Relative Humidity (%)": 38.0,
+      "WBGT (\u00b0C)": 24.29
+    },
+    {
+      "Kickoff (UTC)": "2026-06-13 22:00",
+      "Match": "Brazil vs Morocco",
+      "Stadium/City": "New York/New Jersey (East Rutherford)",
+      "Temperature (\u00b0C)": 30.6,
+      "Relative Humidity (%)": 34.0,
+      "WBGT (\u00b0C)": 27.14
+    },
+    {
+      "Kickoff (UTC)": "2026-06-14 01:00",
+      "Match": "Haiti vs Scotland",
+      "Stadium/City": "Boston (Foxborough)",
+      "Temperature (\u00b0C)": 25.0,
+      "Relative Humidity (%)": 50.0,
+      "WBGT (\u00b0C)": 24.32
+    },
+    {
+      "Kickoff (UTC)": "2026-06-19 22:00",
+      "Match": "Scotland vs Morocco",
+      "Stadium/City": "Boston (Foxborough)",
+      "Temperature (\u00b0C)": 26.1,
+      "Relative Humidity (%)": 36.0,
+      "WBGT (\u00b0C)": 23.51
+    },
+    {
+      "Kickoff (UTC)": "2026-06-20 00:30",
+      "Match": "Brazil vs Haiti",
+      "Stadium/City": "Philadelphia",
+      "Temperature (\u00b0C)": 27.8,
+      "Relative Humidity (%)": 30.0,
+      "WBGT (\u00b0C)": 24.09
+    },
+    {
+      "Kickoff (UTC)": "2026-06-24 22:00",
+      "Match": "Scotland vs Brazil",
+      "Stadium/City": "Miami (Miami Gardens)",
+      "Temperature (\u00b0C)": 27.8,
+      "Relative Humidity (%)": 67.0,
+      "WBGT (\u00b0C)": 29.51
+    },
+    {
+      "Kickoff (UTC)": "2026-06-24 22:00",
+      "Match": "Morocco vs Haiti",
+      "Stadium/City": "Atlanta",
+      "Temperature (\u00b0C)": 27.8,
+      "Relative Humidity (%)": 46.0,
+      "WBGT (\u00b0C)": 26.44
+    },
+    {
+      "Kickoff (UTC)": "2026-06-13 01:00",
+      "Match": "USA vs Paraguay",
+      "Stadium/City": "Los Angeles (Inglewood)",
+      "Temperature (\u00b0C)": 21.7,
+      "Relative Humidity (%)": 73.0,
+      "WBGT (\u00b0C)": 23.67
+    },
+    {
+      "Kickoff (UTC)": "2026-06-14 04:00",
+      "Match": "Australia vs Turkey",
+      "Stadium/City": "Vancouver",
+      "Temperature (\u00b0C)": 21.2,
+      "Relative Humidity (%)": 55.0,
+      "WBGT (\u00b0C)": 21.39
+    },
+    {
+      "Kickoff (UTC)": "2026-06-19 19:00",
+      "Match": "USA vs Australia",
+      "Stadium/City": "Seattle",
+      "Temperature (\u00b0C)": 22.8,
+      "Relative Humidity (%)": 44.0,
+      "WBGT (\u00b0C)": 21.65
+    },
+    {
+      "Kickoff (UTC)": "2026-06-20 03:00",
+      "Match": "Turkey vs Paraguay",
+      "Stadium/City": "San Francisco Bay Area (Santa Clara)",
+      "Temperature (\u00b0C)": 20.0,
+      "Relative Humidity (%)": 59.0,
+      "WBGT (\u00b0C)": 20.69
+    },
+    {
+      "Kickoff (UTC)": "2026-06-26 02:00",
+      "Match": "Turkey vs USA",
+      "Stadium/City": "Los Angeles (Inglewood)",
+      "Temperature (\u00b0C)": 19.4,
+      "Relative Humidity (%)": 73.0,
+      "WBGT (\u00b0C)": 21.39
+    },
+    {
+      "Kickoff (UTC)": "2026-06-26 02:00",
+      "Match": "Paraguay vs Australia",
+      "Stadium/City": "San Francisco Bay Area (Santa Clara)",
+      "Temperature (\u00b0C)": 20.0,
+      "Relative Humidity (%)": 59.0,
+      "WBGT (\u00b0C)": 20.69
+    },
+    {
+      "Kickoff (UTC)": "2026-06-14 17:00",
+      "Match": "Germany vs Cura\u00e7ao",
+      "Stadium/City": "Houston",
+      "Temperature (\u00b0C)": 25.0,
+      "Relative Humidity (%)": 89.0,
+      "WBGT (\u00b0C)": 29.16
+    },
+    {
+      "Kickoff (UTC)": "2026-06-14 23:00",
+      "Match": "Ivory Coast vs Ecuador",
+      "Stadium/City": "Philadelphia",
+      "Temperature (\u00b0C)": 29.4,
+      "Relative Humidity (%)": 43.0,
+      "WBGT (\u00b0C)": 27.51
+    },
+    {
+      "Kickoff (UTC)": "2026-06-20 20:00",
+      "Match": "Germany vs Ivory Coast",
+      "Stadium/City": "Toronto",
+      "Temperature (\u00b0C)": 19.0,
+      "Relative Humidity (%)": 56.0,
+      "WBGT (\u00b0C)": 19.54
+    },
+    {
+      "Kickoff (UTC)": "2026-06-21 00:00",
+      "Match": "Ecuador vs Cura\u00e7ao",
+      "Stadium/City": "Kansas City",
+      "Temperature (\u00b0C)": 27.8,
+      "Relative Humidity (%)": 52.0,
+      "WBGT (\u00b0C)": 27.31
+    },
+    {
+      "Kickoff (UTC)": "2026-06-25 20:00",
+      "Match": "Cura\u00e7ao vs Ivory Coast",
+      "Stadium/City": "Philadelphia",
+      "Temperature (\u00b0C)": 30.0,
+      "Relative Humidity (%)": 40.0,
+      "WBGT (\u00b0C)": 27.6
+    },
+    {
+      "Kickoff (UTC)": "2026-06-25 20:00",
+      "Match": "Ecuador vs Germany",
+      "Stadium/City": "New York/New Jersey (East Rutherford)",
+      "Temperature (\u00b0C)": 27.8,
+      "Relative Humidity (%)": 42.0,
+      "WBGT (\u00b0C)": 25.85
+    },
+    {
+      "Kickoff (UTC)": "2026-06-14 20:00",
+      "Match": "Netherlands vs Japan",
+      "Stadium/City": "Dallas (Arlington)",
+      "Temperature (\u00b0C)": 29.0,
+      "Relative Humidity (%)": 63.0,
+      "WBGT (\u00b0C)": 30.27
+    },
+    {
+      "Kickoff (UTC)": "2026-06-15 02:00",
+      "Match": "Sweden vs Tunisia",
+      "Stadium/City": "Monterrey (Guadalupe)",
+      "Temperature (\u00b0C)": 29.0,
+      "Relative Humidity (%)": 74.0,
+      "WBGT (\u00b0C)": 31.99
+    },
+    {
+      "Kickoff (UTC)": "2026-06-20 17:00",
+      "Match": "Netherlands vs Sweden",
+      "Stadium/City": "Houston",
+      "Temperature (\u00b0C)": 31.0,
+      "Relative Humidity (%)": 70.0,
+      "WBGT (\u00b0C)": 33.83
+    },
+    {
+      "Kickoff (UTC)": "2026-06-21 04:00",
+      "Match": "Tunisia vs Japan",
+      "Stadium/City": "Monterrey (Guadalupe)",
+      "Temperature (\u00b0C)": 26.0,
+      "Relative Humidity (%)": 74.0,
+      "WBGT (\u00b0C)": 28.43
+    },
+    {
+      "Kickoff (UTC)": "2026-06-25 23:00",
+      "Match": "Japan vs Sweden",
+      "Stadium/City": "Dallas (Arlington)",
+      "Temperature (\u00b0C)": 33.5,
+      "Relative Humidity (%)": 41.0,
+      "WBGT (\u00b0C)": 31.24
+    },
+    {
+      "Kickoff (UTC)": "2026-06-25 23:00",
+      "Match": "Tunisia vs Netherlands",
+      "Stadium/City": "Kansas City",
+      "Temperature (\u00b0C)": 22.2,
+      "Relative Humidity (%)": 91.0,
+      "WBGT (\u00b0C)": 26.07
+    },
+    {
+      "Kickoff (UTC)": "2026-06-15 19:00",
+      "Match": "Belgium vs Egypt",
+      "Stadium/City": "Seattle",
+      "Temperature (\u00b0C)": 29.4,
+      "Relative Humidity (%)": 31.0,
+      "WBGT (\u00b0C)": 25.59
+    },
+    {
+      "Kickoff (UTC)": "2026-06-16 01:00",
+      "Match": "Iran vs New Zealand",
+      "Stadium/City": "Los Angeles (Inglewood)",
+      "Temperature (\u00b0C)": 20.6,
+      "Relative Humidity (%)": 70.0,
+      "WBGT (\u00b0C)": 22.28
+    },
+    {
+      "Kickoff (UTC)": "2026-06-21 19:00",
+      "Match": "Belgium vs Iran",
+      "Stadium/City": "Los Angeles (Inglewood)",
+      "Temperature (\u00b0C)": 21.1,
+      "Relative Humidity (%)": 61.0,
+      "WBGT (\u00b0C)": 21.89
+    },
+    {
+      "Kickoff (UTC)": "2026-06-22 01:00",
+      "Match": "New Zealand vs Egypt",
+      "Stadium/City": "Vancouver",
+      "Temperature (\u00b0C)": 23.6,
+      "Relative Humidity (%)": 41.0,
+      "WBGT (\u00b0C)": 22.0
+    },
+    {
+      "Kickoff (UTC)": "2026-06-27 03:00",
+      "Match": "Egypt vs Iran",
+      "Stadium/City": "Seattle",
+      "Temperature (\u00b0C)": 17.2,
+      "Relative Humidity (%)": 67.0,
+      "WBGT (\u00b0C)": 18.85
+    },
+    {
+      "Kickoff (UTC)": "2026-06-27 03:00",
+      "Match": "New Zealand vs Belgium",
+      "Stadium/City": "Vancouver",
+      "Temperature (\u00b0C)": 16.1,
+      "Relative Humidity (%)": 88.0,
+      "WBGT (\u00b0C)": 19.38
+    },
+    {
+      "Kickoff (UTC)": "2026-06-15 16:00",
+      "Match": "Spain vs Cape Verde",
+      "Stadium/City": "Atlanta",
+      "Temperature (\u00b0C)": 23.3,
+      "Relative Humidity (%)": 64.0,
+      "WBGT (\u00b0C)": 24.33
+    },
+    {
+      "Kickoff (UTC)": "2026-06-15 22:00",
+      "Match": "Saudi Arabia vs Uruguay",
+      "Stadium/City": "Miami (Miami Gardens)",
+      "Temperature (\u00b0C)": 33.3,
+      "Relative Humidity (%)": 52.0,
+      "WBGT (\u00b0C)": 33.24
+    },
+    {
+      "Kickoff (UTC)": "2026-06-21 16:00",
+      "Match": "Spain vs Saudi Arabia",
+      "Stadium/City": "Atlanta",
+      "Temperature (\u00b0C)": 23.9,
+      "Relative Humidity (%)": 82.0,
+      "WBGT (\u00b0C)": 27.02
+    },
+    {
+      "Kickoff (UTC)": "2026-06-21 22:00",
+      "Match": "Uruguay vs Cape Verde",
+      "Stadium/City": "Miami (Miami Gardens)",
+      "Temperature (\u00b0C)": 33.9,
+      "Relative Humidity (%)": 49.0,
+      "WBGT (\u00b0C)": 33.31
+    },
+    {
+      "Kickoff (UTC)": "2026-06-27 00:00",
+      "Match": "Cape Verde vs Saudi Arabia",
+      "Stadium/City": "Houston",
+      "Temperature (\u00b0C)": 31.0,
+      "Relative Humidity (%)": 55.0,
+      "WBGT (\u00b0C)": 31.19
+    },
+    {
+      "Kickoff (UTC)": "2026-06-27 00:00",
+      "Match": "Uruguay vs Spain",
+      "Stadium/City": "Guadalajara (Zapopan)",
+      "Temperature (\u00b0C)": 20.6,
+      "Relative Humidity (%)": 81.0,
+      "WBGT (\u00b0C)": 23.32
+    },
+    {
+      "Kickoff (UTC)": "2026-06-16 19:00",
+      "Match": "France vs Senegal",
+      "Stadium/City": "New York/New Jersey (East Rutherford)",
+      "Temperature (\u00b0C)": 25.0,
+      "Relative Humidity (%)": 31.0,
+      "WBGT (\u00b0C)": 21.96
+    },
+    {
+      "Kickoff (UTC)": "2026-06-16 22:00",
+      "Match": "Iraq vs Norway",
+      "Stadium/City": "Boston (Foxborough)",
+      "Temperature (\u00b0C)": 24.4,
+      "Relative Humidity (%)": 33.0,
+      "WBGT (\u00b0C)": 21.73
+    },
+    {
+      "Kickoff (UTC)": "2026-06-22 21:00",
+      "Match": "France vs Iraq",
+      "Stadium/City": "Philadelphia",
+      "Temperature (\u00b0C)": 30.6,
+      "Relative Humidity (%)": 57.0,
+      "WBGT (\u00b0C)": 31.09
+    },
+    {
+      "Kickoff (UTC)": "2026-06-23 00:00",
+      "Match": "Norway vs Senegal",
+      "Stadium/City": "New York/New Jersey (East Rutherford)",
+      "Temperature (\u00b0C)": 20.0,
+      "Relative Humidity (%)": 96.0,
+      "WBGT (\u00b0C)": 24.08
+    },
+    {
+      "Kickoff (UTC)": "2026-06-26 19:00",
+      "Match": "Norway vs France",
+      "Stadium/City": "Boston (Foxborough)",
+      "Temperature (\u00b0C)": 23.3,
+      "Relative Humidity (%)": 76.0,
+      "WBGT (\u00b0C)": 25.67
+    },
+    {
+      "Kickoff (UTC)": "2026-06-26 19:00",
+      "Match": "Senegal vs Iraq",
+      "Stadium/City": "Toronto",
+      "Temperature (\u00b0C)": 21.0,
+      "Relative Humidity (%)": 73.0,
+      "WBGT (\u00b0C)": 22.96
+    },
+    {
+      "Kickoff (UTC)": "2026-06-17 01:00",
+      "Match": "Argentina vs Algeria",
+      "Stadium/City": "Kansas City",
+      "Temperature (\u00b0C)": 27.2,
+      "Relative Humidity (%)": 32.0,
+      "WBGT (\u00b0C)": 23.88
+    },
+    {
+      "Kickoff (UTC)": "2026-06-17 04:00",
+      "Match": "Austria vs Jordan",
+      "Stadium/City": "San Francisco Bay Area (Santa Clara)",
+      "Temperature (\u00b0C)": 17.8,
+      "Relative Humidity (%)": 75.0,
+      "WBGT (\u00b0C)": 20.03
+    },
+    {
+      "Kickoff (UTC)": "2026-06-22 17:00",
+      "Match": "Argentina vs Austria",
+      "Stadium/City": "Dallas (Arlington)",
+      "Temperature (\u00b0C)": 31.2,
+      "Relative Humidity (%)": 63.0,
+      "WBGT (\u00b0C)": 32.84
+    },
+    {
+      "Kickoff (UTC)": "2026-06-23 03:00",
+      "Match": "Jordan vs Algeria",
+      "Stadium/City": "San Francisco Bay Area (Santa Clara)",
+      "Temperature (\u00b0C)": 17.8,
+      "Relative Humidity (%)": 73.0,
+      "WBGT (\u00b0C)": 19.87
+    },
+    {
+      "Kickoff (UTC)": "2026-06-28 02:00",
+      "Match": "Algeria vs Austria",
+      "Stadium/City": "Kansas City",
+      "Temperature (\u00b0C)": 28.9,
+      "Relative Humidity (%)": 70.0,
+      "WBGT (\u00b0C)": 31.25
+    },
+    {
+      "Kickoff (UTC)": "2026-06-28 02:00",
+      "Match": "Jordan vs Argentina",
+      "Stadium/City": "Dallas (Arlington)",
+      "Temperature (\u00b0C)": 32.1,
+      "Relative Humidity (%)": 50.0,
+      "WBGT (\u00b0C)": 31.5
+    },
+    {
+      "Kickoff (UTC)": "2026-06-17 17:00",
+      "Match": "Portugal vs DR Congo",
+      "Stadium/City": "Houston",
+      "Temperature (\u00b0C)": 28.0,
+      "Relative Humidity (%)": 79.0,
+      "WBGT (\u00b0C)": 31.51
+    },
+    {
+      "Kickoff (UTC)": "2026-06-18 02:00",
+      "Match": "Uzbekistan vs Colombia",
+      "Stadium/City": "Mexico City",
+      "Temperature (\u00b0C)": 16.2,
+      "Relative Humidity (%)": 86.0,
+      "WBGT (\u00b0C)": 19.34
+    },
+    {
+      "Kickoff (UTC)": "2026-06-23 17:00",
+      "Match": "Portugal vs Uzbekistan",
+      "Stadium/City": "Houston",
+      "Temperature (\u00b0C)": 32.0,
+      "Relative Humidity (%)": 56.0,
+      "WBGT (\u00b0C)": 32.51
+    },
+    {
+      "Kickoff (UTC)": "2026-06-24 02:00",
+      "Match": "Colombia vs DR Congo",
+      "Stadium/City": "Guadalajara (Zapopan)",
+      "Temperature (\u00b0C)": 21.8,
+      "Relative Humidity (%)": 71.0,
+      "WBGT (\u00b0C)": 23.57
+    },
+    {
+      "Kickoff (UTC)": "2026-06-27 23:30",
+      "Match": "Colombia vs Portugal",
+      "Stadium/City": "Miami (Miami Gardens)",
+      "Temperature (\u00b0C)": 31.7,
+      "Relative Humidity (%)": 65.0,
+      "WBGT (\u00b0C)": 33.81
+    },
+    {
+      "Kickoff (UTC)": "2026-06-27 23:30",
+      "Match": "DR Congo vs Uzbekistan",
+      "Stadium/City": "Atlanta",
+      "Temperature (\u00b0C)": 31.7,
+      "Relative Humidity (%)": 48.0,
+      "WBGT (\u00b0C)": 30.7
+    },
+    {
+      "Kickoff (UTC)": "2026-06-17 20:00",
+      "Match": "England vs Croatia",
+      "Stadium/City": "Dallas (Arlington)",
+      "Temperature (\u00b0C)": 32.3,
+      "Relative Humidity (%)": 52.0,
+      "WBGT (\u00b0C)": 32.1
+    },
+    {
+      "Kickoff (UTC)": "2026-06-17 23:00",
+      "Match": "Ghana vs Panama",
+      "Stadium/City": "Toronto",
+      "Temperature (\u00b0C)": 15.0,
+      "Relative Humidity (%)": 82.0,
+      "WBGT (\u00b0C)": 17.93
+    },
+    {
+      "Kickoff (UTC)": "2026-06-23 20:00",
+      "Match": "England vs Ghana",
+      "Stadium/City": "Boston (Foxborough)",
+      "Temperature (\u00b0C)": 19.4,
+      "Relative Humidity (%)": 87.0,
+      "WBGT (\u00b0C)": 22.62
+    },
+    {
+      "Kickoff (UTC)": "2026-06-23 23:00",
+      "Match": "Panama vs Croatia",
+      "Stadium/City": "Toronto",
+      "Temperature (\u00b0C)": 23.0,
+      "Relative Humidity (%)": 47.0,
+      "WBGT (\u00b0C)": 22.16
+    },
+    {
+      "Kickoff (UTC)": "2026-06-27 21:00",
+      "Match": "Panama vs England",
+      "Stadium/City": "New York/New Jersey (East Rutherford)",
+      "Temperature (\u00b0C)": 22.2,
+      "Relative Humidity (%)": 84.0,
+      "WBGT (\u00b0C)": 25.34
+    },
+    {
+      "Kickoff (UTC)": "2026-06-27 21:00",
+      "Match": "Croatia vs Ghana",
+      "Stadium/City": "Philadelphia",
+      "Temperature (\u00b0C)": 22.2,
+      "Relative Humidity (%)": 87.0,
+      "WBGT (\u00b0C)": 25.65
+    },
+    {
+      "Kickoff (UTC)": "2026-06-28 19:00",
+      "Match": "South Africa vs Canada",
+      "Stadium/City": "Los Angeles (Inglewood)",
+      "Temperature (\u00b0C)": 20.6,
+      "Relative Humidity (%)": 57.0,
+      "WBGT (\u00b0C)": 21.04
+    },
+    {
+      "Kickoff (UTC)": "2026-06-29 20:30",
+      "Match": "Germany vs Paraguay",
+      "Stadium/City": "Boston (Foxborough)",
+      "Temperature (\u00b0C)": 27.8,
+      "Relative Humidity (%)": 42.0,
+      "WBGT (\u00b0C)": 25.85
+    },
+    {
+      "Kickoff (UTC)": "2026-06-30 01:00",
+      "Match": "Netherlands vs Morocco",
+      "Stadium/City": "Monterrey (Guadalupe)",
+      "Temperature (\u00b0C)": 33.0,
+      "Relative Humidity (%)": 41.0,
+      "WBGT (\u00b0C)": 30.73
+    },
+    {
+      "Kickoff (UTC)": "2026-06-29 17:00",
+      "Match": "Brazil vs Japan",
+      "Stadium/City": "Houston",
+      "Temperature (\u00b0C)": 32.0,
+      "Relative Humidity (%)": 63.0,
+      "WBGT (\u00b0C)": 33.81
+    },
+    {
+      "Kickoff (UTC)": "2026-06-30 21:00",
+      "Match": "France vs Sweden",
+      "Stadium/City": "New York/New Jersey (East Rutherford)",
+      "Temperature (\u00b0C)": 32.2,
+      "Relative Humidity (%)": 42.0,
+      "WBGT (\u00b0C)": 30.11
+    },
+    {
+      "Kickoff (UTC)": "2026-06-30 17:00",
+      "Match": "Ivory Coast vs Norway",
+      "Stadium/City": "Dallas (Arlington)",
+      "Temperature (\u00b0C)": 31.3,
+      "Relative Humidity (%)": 51.0,
+      "WBGT (\u00b0C)": 30.81
+    },
+    {
+      "Kickoff (UTC)": "2026-07-01 01:00",
+      "Match": "Mexico vs Ecuador",
+      "Stadium/City": "Mexico City",
+      "Temperature (\u00b0C)": 17.3,
+      "Relative Humidity (%)": 72.0,
+      "WBGT (\u00b0C)": 19.32
+    },
+    {
+      "Kickoff (UTC)": "2026-07-01 16:00",
+      "Match": "England vs DR Congo",
+      "Stadium/City": "Atlanta",
+      "Temperature (\u00b0C)": 31.1,
+      "Relative Humidity (%)": 63.0,
+      "WBGT (\u00b0C)": 32.72
+    },
+    {
+      "Kickoff (UTC)": "2026-07-02 00:00",
+      "Match": "USA vs Bosnia & Herzegovina",
+      "Stadium/City": "San Francisco Bay Area (Santa Clara)",
+      "Temperature (\u00b0C)": 24.4,
+      "Relative Humidity (%)": 48.0,
+      "WBGT (\u00b0C)": 23.52
+    },
+    {
+      "Kickoff (UTC)": "2026-07-01 20:00",
+      "Match": "Belgium vs Senegal",
+      "Stadium/City": "Seattle",
+      "Temperature (\u00b0C)": 16.7,
+      "Relative Humidity (%)": 62.0,
+      "WBGT (\u00b0C)": 18.03
+    },
+    {
+      "Kickoff (UTC)": "2026-07-02 23:00",
+      "Match": "Portugal vs Croatia",
+      "Stadium/City": "Toronto",
+      "Temperature (\u00b0C)": 22.0,
+      "Relative Humidity (%)": 88.0,
+      "WBGT (\u00b0C)": 25.53
+    },
+    {
+      "Kickoff (UTC)": "2026-07-02 19:00",
+      "Match": "Spain vs Austria",
+      "Stadium/City": "Los Angeles (Inglewood)",
+      "Temperature (\u00b0C)": 20.6,
+      "Relative Humidity (%)": 65.0,
+      "WBGT (\u00b0C)": 21.8
+    },
+    {
+      "Kickoff (UTC)": "2026-07-03 03:00",
+      "Match": "Switzerland vs Algeria",
+      "Stadium/City": "Vancouver",
+      "Temperature (\u00b0C)": 14.2,
+      "Relative Humidity (%)": 95.0,
+      "WBGT (\u00b0C)": 18.03
+    },
+    {
+      "Kickoff (UTC)": "2026-07-03 22:00",
+      "Match": "Argentina vs Cape Verde",
+      "Stadium/City": "Miami (Miami Gardens)",
+      "Temperature (\u00b0C)": 29.2,
+      "Relative Humidity (%)": 75.0,
+      "WBGT (\u00b0C)": 32.4
+    },
+    {
+      "Kickoff (UTC)": "2026-07-04 01:30",
+      "Match": "Colombia vs Ghana",
+      "Stadium/City": "Kansas City",
+      "Temperature (\u00b0C)": 32.2,
+      "Relative Humidity (%)": 56.0,
+      "WBGT (\u00b0C)": 32.74
+    },
+    {
+      "Kickoff (UTC)": "2026-07-03 18:00",
+      "Match": "Australia vs Egypt",
+      "Stadium/City": "Dallas (Arlington)",
+      "Temperature (\u00b0C)": 33.9,
+      "Relative Humidity (%)": 36.0,
+      "WBGT (\u00b0C)": 30.62
+    },
+    {
+      "Kickoff (UTC)": "2026-07-04 21:00",
+      "Match": "Paraguay vs France",
+      "Stadium/City": "Philadelphia",
+      "Temperature (\u00b0C)": 37.8,
+      "Relative Humidity (%)": 32.0,
+      "WBGT (\u00b0C)": 33.58
+    },
+    {
+      "Kickoff (UTC)": "2026-07-04 17:00",
+      "Match": "Canada vs Morocco",
+      "Stadium/City": "Houston",
+      "Temperature (\u00b0C)": 32.0,
+      "Relative Humidity (%)": 56.0,
+      "WBGT (\u00b0C)": 32.51
+    },
+    {
+      "Kickoff (UTC)": "2026-07-05 20:00",
+      "Match": "Brazil vs Norway",
+      "Stadium/City": "New York/New Jersey (East Rutherford)",
+      "Temperature (\u00b0C)": 28.3,
+      "Relative Humidity (%)": 67.0,
+      "WBGT (\u00b0C)": 30.08
+    },
+    {
+      "Kickoff (UTC)": "2026-07-06 00:00",
+      "Match": "Mexico vs England",
+      "Stadium/City": "Mexico City",
+      "Temperature (\u00b0C)": 16.5,
+      "Relative Humidity (%)": 88.0,
+      "WBGT (\u00b0C)": 19.77
+    },
+    {
+      "Kickoff (UTC)": "2026-07-06 19:00",
+      "Match": "Portugal vs Spain",
+      "Stadium/City": "Dallas (Arlington)",
+      "Temperature (\u00b0C)": 35.1,
+      "Relative Humidity (%)": 37.0,
+      "WBGT (\u00b0C)": 32.03
+    },
+    {
+      "Kickoff (UTC)": "2026-07-07 00:00",
+      "Match": "USA vs Belgium",
+      "Stadium/City": "Seattle",
+      "Temperature (\u00b0C)": 27.8,
+      "Relative Humidity (%)": 33.0,
+      "WBGT (\u00b0C)": 24.53
+    },
+    {
+      "Kickoff (UTC)": "2026-07-07 16:00",
+      "Match": "Argentina vs Egypt",
+      "Stadium/City": "Atlanta",
+      "Temperature (\u00b0C)": 29.4,
+      "Relative Humidity (%)": 65.0,
+      "WBGT (\u00b0C)": 31.05
+    },
+    {
+      "Kickoff (UTC)": "2026-07-07 20:00",
+      "Match": "Switzerland vs Colombia",
+      "Stadium/City": "Vancouver",
+      "Temperature (\u00b0C)": 23.3,
+      "Relative Humidity (%)": 48.0,
+      "WBGT (\u00b0C)": 22.53
+    },
+    {
+      "Kickoff (UTC)": "2026-07-09 20:00",
+      "Match": "France vs Morocco",
+      "Stadium/City": "Boston (Foxborough)",
+      "Temperature (\u00b0C)": 32.2,
+      "Relative Humidity (%)": 45.0,
+      "WBGT (\u00b0C)": 30.67
+    },
+    {
+      "Kickoff (UTC)": "2026-07-10 19:00",
+      "Match": "Spain vs Belgium",
+      "Stadium/City": "Los Angeles (Inglewood)",
+      "Temperature (\u00b0C)": 23.9,
+      "Relative Humidity (%)": 62.0,
+      "WBGT (\u00b0C)": 24.7
+    },
+    {
+      "Kickoff (UTC)": "2026-07-11 21:00",
+      "Match": "Norway vs England",
+      "Stadium/City": "Miami (Miami Gardens)",
+      "Temperature (\u00b0C)": 31.7,
+      "Relative Humidity (%)": 68.0,
+      "WBGT (\u00b0C)": 34.36
+    },
+    {
+      "Kickoff (UTC)": "2026-07-12 01:00",
+      "Match": "Argentina vs Switzerland",
+      "Stadium/City": "Kansas City",
+      "Temperature (\u00b0C)": 30.0,
+      "Relative Humidity (%)": 53.0,
+      "WBGT (\u00b0C)": 29.76
+    },
+    {
+      "Kickoff (UTC)": "2026-07-14 19:00",
+      "Match": "France vs Spain",
+      "Stadium/City": "Dallas (Arlington)",
+      "Temperature (\u00b0C)": 30.3,
+      "Relative Humidity (%)": 54.0,
+      "WBGT (\u00b0C)": 30.25
+    },
+    {
+      "Kickoff (UTC)": "2026-07-15 19:00",
+      "Match": "England vs Argentina",
+      "Stadium/City": "Atlanta",
+      "Temperature (\u00b0C)": 31.1,
+      "Relative Humidity (%)": 57.0,
+      "WBGT (\u00b0C)": 31.66
+    },
+    {
+      "Kickoff (UTC)": "2026-07-18 21:00",
+      "Match": "France vs England",
+      "Stadium/City": "Miami (Miami Gardens)",
+      "Temperature (\u00b0C)": 31.1,
+      "Relative Humidity (%)": 73.0,
+      "WBGT (\u00b0C)": 34.49
+    },
+    {
+      "Kickoff (UTC)": "2026-07-19 19:00",
+      "Match": "Spain vs Argentina",
+      "Stadium/City": "New York/New Jersey (East Rutherford)",
+      "Temperature (\u00b0C)": 26.7,
+      "Relative Humidity (%)": 41.0,
+      "WBGT (\u00b0C)": 24.71
+    }
+  ],
+  "stations": [
+    {
+      "Stadium/City": "Mexico City",
+      "Station ID": "76681",
+      "Station Name": "Geografia Unam D.f. / Ciudad Universitaria",
+      "Station Latitude": 19.3167,
+      "Station Longitude": -99.1833
+    },
+    {
+      "Stadium/City": "Guadalajara (Zapopan)",
+      "Station ID": "MMZP0",
+      "Station Name": "Zapopan / La Puerta",
+      "Station Latitude": 20.7507,
+      "Station Longitude": -103.4624
+    },
+    {
+      "Stadium/City": "Atlanta",
+      "Station ID": "KFTY0",
+      "Station Name": "Atlanta / Carroll Heights",
+      "Station Latitude": 33.7791,
+      "Station Longitude": -84.5214
+    },
+    {
+      "Stadium/City": "Monterrey (Guadalupe)",
+      "Station ID": "MMMY0",
+      "Station Name": "Monterrey / Las Ladrilleras",
+      "Station Latitude": 25.7786,
+      "Station Longitude": -100.1071
+    },
+    {
+      "Stadium/City": "Toronto",
+      "Station ID": "71265",
+      "Station Name": "Toronto Island Airport",
+      "Station Latitude": 43.6333,
+      "Station Longitude": -79.4
+    },
+    {
+      "Stadium/City": "San Francisco Bay Area (Santa Clara)",
+      "Station ID": "KSJC0",
+      "Station Name": "San Jose / Santa Clara Trailer Village",
+      "Station Latitude": 37.3627,
+      "Station Longitude": -121.9291
+    },
+    {
+      "Stadium/City": "Los Angeles (Inglewood)",
+      "Station ID": "KHHR0",
+      "Station Name": "Hawthorne / Cypave",
+      "Station Latitude": 33.9228,
+      "Station Longitude": -118.3352
+    },
+    {
+      "Stadium/City": "Vancouver",
+      "Station ID": "71201",
+      "Station Name": "Vancouver Harbour CS",
+      "Station Latitude": 49.3,
+      "Station Longitude": -123.12
+    },
+    {
+      "Stadium/City": "Seattle",
+      "Station ID": "KBFI0",
+      "Station Name": "Seattle / South Park",
+      "Station Latitude": 47.53,
+      "Station Longitude": -122.302
+    },
+    {
+      "Stadium/City": "New York/New Jersey (East Rutherford)",
+      "Station ID": "KTEB0",
+      "Station Name": "Teterboro",
+      "Station Latitude": 40.8501,
+      "Station Longitude": -74.0608
+    },
+    {
+      "Stadium/City": "Boston (Foxborough)",
+      "Station ID": "KOWD0",
+      "Station Name": "Norwood",
+      "Station Latitude": 42.1905,
+      "Station Longitude": -71.1729
+    },
+    {
+      "Stadium/City": "Philadelphia",
+      "Station ID": "72408",
+      "Station Name": "Philadelphia International Airport",
+      "Station Latitude": 39.8667,
+      "Station Longitude": -75.2333
+    },
+    {
+      "Stadium/City": "Miami (Miami Gardens)",
+      "Station ID": "KHWO0",
+      "Station Name": "Hollywood / Pembroke Pines",
+      "Station Latitude": 26.0012,
+      "Station Longitude": -80.2407
+    },
+    {
+      "Stadium/City": "Houston",
+      "Station ID": "877AW",
+      "Station Name": "John Dunn Helistop",
+      "Station Latitude": 29.714,
+      "Station Longitude": -95.395
+    },
+    {
+      "Stadium/City": "Kansas City",
+      "Station ID": "KMKC0",
+      "Station Name": "Kansas City / Harlem",
+      "Station Latitude": 39.1232,
+      "Station Longitude": -94.5928
+    },
+    {
+      "Stadium/City": "Dallas (Arlington)",
+      "Station ID": "KGPM0",
+      "Station Name": "Grand Prairie / Florence Hill",
+      "Station Latitude": 32.6988,
+      "Station Longitude": -97.0469
+    }
+  ]
+}

@@ -1,12 +1,17 @@
 import streamlit as st
 import pandas as pd
-from datetime import datetime, time, timedelta
+from datetime import datetime, time, timedelta, timezone
 import geopy.geocoders
 from meteostat import Point, daily, hourly, stations
 import requests
+import json
+import os
+from pathlib import Path
 import re
 import time as pytime
 from utils.physics import calculate_wbgt_celsius
+
+WORLD_CUP_CACHE_PATH = Path(__file__).resolve().parent.parent / "data" / "world_cup_2026_cache.json"
 
 WORLD_CUP_GROUNDS = {
     'Atlanta': (33.7554, -84.4006),
@@ -29,6 +34,9 @@ WORLD_CUP_GROUNDS = {
 
 @st.cache_data
 def get_location_coordinates(location_name):
+    if not location_name or not str(location_name).strip():
+        return None, None
+    location_name = str(location_name).strip()
     if location_name in WORLD_CUP_GROUNDS:
         return WORLD_CUP_GROUNDS[location_name]
     try:
@@ -54,7 +62,7 @@ def get_world_cup_matches():
 def process_world_cup_data(matches):
     results = []
     stations_used = {}
-    now = datetime.utcnow()
+    now = datetime.now(timezone.utc).replace(tzinfo=None)
     
     for match in matches:
         date_str = match.get("date")
@@ -131,7 +139,7 @@ def process_world_cup_data(matches):
 @st.cache_data(ttl=3600)
 def process_upcoming_world_cup_data(matches):
     results = []
-    now = datetime.utcnow()
+    now = datetime.now(timezone.utc).replace(tzinfo=None)
     five_days_from_now = now + timedelta(days=5)
     
     for match in matches:
@@ -201,3 +209,47 @@ def process_upcoming_world_cup_data(matches):
             continue
             
     return pd.DataFrame(results)
+
+def load_world_cup_cache():
+    if not WORLD_CUP_CACHE_PATH.exists():
+        return None
+    try:
+        payload = json.loads(WORLD_CUP_CACHE_PATH.read_text(encoding="utf-8"))
+        if (
+            isinstance(payload, dict)
+            and isinstance(payload.get("matches"), list)
+            and isinstance(payload.get("stations"), list)
+        ):
+            return (
+                pd.DataFrame(payload["matches"]),
+                pd.DataFrame(payload["stations"]),
+                payload.get("fetched_at"),
+            )
+    except (OSError, json.JSONDecodeError):
+        return None
+    return None
+
+def save_world_cup_cache(df_wc, df_stations):
+    WORLD_CUP_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    fetched_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    payload = {
+        "fetched_at": fetched_at,
+        "matches": json.loads(df_wc.to_json(orient="records")),
+        "stations": json.loads(df_stations.to_json(orient="records")),
+    }
+    tmp_path = WORLD_CUP_CACHE_PATH.with_suffix(".tmp")
+    tmp_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    os.replace(tmp_path, WORLD_CUP_CACHE_PATH)
+    return fetched_at
+
+def fetch_and_cache_world_cup_data():
+    get_world_cup_matches.clear()
+    process_world_cup_data.clear()
+    matches = get_world_cup_matches()
+    if not matches:
+        return None, None, None
+    df_wc, df_stations = process_world_cup_data(matches)
+    if not df_wc.empty:
+        fetched_at = save_world_cup_cache(df_wc, df_stations)
+        return df_wc, df_stations, fetched_at
+    return df_wc, df_stations, None

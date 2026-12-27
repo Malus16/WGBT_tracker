@@ -10,3 +10,7 @@ global-land-mask
 reverse_geocoder
 plotly
 pvlib
+xarray
+zarr
+gcsfs
+dask

@@ -183,10 +183,10 @@ if 'comfort_map_df' in st.session_state:
     geojson_grid = {"type": "FeatureCollection", "features": features}
     map_df['id'] = map_df.index.astype(str)
     
-    fig = px.choropleth_mapbox(
+    fig = px.choropleth_map(
         map_df, geojson=geojson_grid, locations='id', color='score',
         center=dict(lat=56.2, lon=11.5), zoom=6.5,
-        mapbox_style="carto-positron",
+        map_style="carto-positron",
         color_continuous_scale="Turbo",
         range_color=[0, 100] if absolute_scale else None,
         opacity=0.7,
@@ -195,7 +195,7 @@ if 'comfort_map_df' in st.session_state:
     )
     fig.update_layout(margin={"r":0,"t":40,"l":0,"b":0}, height=800)
     
-    st.plotly_chart(fig, use_container_width=True, config={'scrollZoom': True})
+    st.plotly_chart(fig, width="stretch", config={'scrollZoom': True})
     
     top_10 = map_df.sort_values(by="score", ascending=False).head(10).drop(columns=['id'])
     st.dataframe(top_10.style.format({"score": "{:.1f}", "lat": "{:.2f}", "lon": "{:.2f}"}))
